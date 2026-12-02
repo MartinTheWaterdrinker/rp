@@ -5,6 +5,8 @@
 % Naloga 1.3.2: vključite paket `predavanja'.
 \usepackage{pgfpages}
 \usepackage{array}
+\usepackage{tikz}
+\usetikzlibrary{intersections}
 % Naloga 1.3.3: definirajte okolje `izrek'.
 % Namig: z iskanjem po datotekah (Ctrl+Shift+F oz. Cmd+Shift+F) 
 % poiščite niz `{izrek}'.
@@ -24,8 +26,9 @@
 \title{Matematični izrazi in uporaba paketa \texttt{beamer}}
 \subtitle{Vaje pri predmetu \emph{Računalniški praktikum}}
 \institute{Fakulteta za matematiko in fiziko}
-\titlepage
 \date{}
+\titlepage
+
 % Naloga 1.3.5: pripravite kazalo vsebine.
 % 1. Naslov prosojnice s kazalom vsebine naj bo "Kratek pregled".
 % 2. Z neobveznim argumentom `pausesections' (v oglatih oklepajih)
@@ -34,7 +37,7 @@
 % 3. Ker ni videti preveč lepo, neobvezni argument zakomentirajte.
 \begin{frame}%[pausesections]
     \frametitle{Kratek pregled}
-
+    \tableofcontents
     
 \end{frame}
 \section{Paket \texttt{beamer}}
@@ -46,5 +49,5 @@
 \section{Paket \texttt{beamer} in tabele}
 \input{prosojnice/5-beamer-tabele.tex}
 \section{Risanje s paketom TikZ}
-
+\input{prosojnice/6-risanje-tikz.tex}
 \end{document}
